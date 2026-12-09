@@ -7,12 +7,12 @@
   "plugins": [
     {
       "name": "codevibe-claude",
-      "version": "2.0.130",
+      "version": "2.0.131",
       "description": "Control Claude Code from your iPhone and Android — real-time sync, approve file edits, send prompts by voice. Part of CodeVibe.",
       "source": {
         "source": "npm",
         "package": "@quantiya/codevibe-claude-plugin",
-        "version": "2.0.130"
+        "version": "2.0.131"
       }
     }
   ]
